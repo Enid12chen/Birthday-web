@@ -17,3 +17,7 @@
 高级定制示例：https://hopeofthepantheon.me/birthday/examples/advanced-demo/?lang=zh-CN
 
 打开主页即可开始制作；想先看效果的话，可以打开示例链接。
+
+## 使用说明书
+
+完整的图文使用指南（含 27 张真实截图），见 [使用说明书.md](./使用说明书.md)。
