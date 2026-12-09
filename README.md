@@ -6,7 +6,7 @@
 
 | 用途 | 完整网址 |
 | --- | --- |
-| 项目主页 / 开始制作 | `https://hopeofthepantheon.me/birthday/create/?lang=zh-CN&draft=local` |
+| 项目主页 / 开始制作 | `https://hopeofthepantheon.me/zh-cn/` |
 | 高级定制示例 | `https://hopeofthepantheon.me/birthday/examples/advanced-demo/?lang=zh-CN` |
 | 快速制作 | `https://hopeofthepantheon.me/birthday/fast/?lang=zh-CN` |
 | 指南 / 价格 / 条款 / 退款 / 反馈 | `https://hopeofthepantheon.me/birthday/info/?lang=zh-CN` |
@@ -15,7 +15,7 @@
 纯文本形式（方便程序提取）：
 
 ```text
-项目主页 = https://hopeofthepantheon.me/birthday/create/?lang=zh-CN&draft=local
+项目主页 = https://hopeofthepantheon.me/zh-cn/
 高级定制示例 = https://hopeofthepantheon.me/birthday/examples/advanced-demo/?lang=zh-CN
 快速制作 = https://hopeofthepantheon.me/birthday/fast/?lang=zh-CN
 指南与政策 = https://hopeofthepantheon.me/birthday/info/?lang=zh-CN
@@ -32,7 +32,7 @@
 
 ## 在线体验
 
-- **项目主页（开始制作）**：[https://hopeofthepantheon.me/birthday/create/?lang=zh-CN&draft=local](https://hopeofthepantheon.me/birthday/create/?lang=zh-CN&draft=local)
+- **项目主页（开始制作）**：[https://hopeofthepantheon.me/zh-cn/](https://hopeofthepantheon.me/zh-cn/)
 - **高级定制示例**：[https://hopeofthepantheon.me/birthday/examples/advanced-demo/?lang=zh-CN](https://hopeofthepantheon.me/birthday/examples/advanced-demo/?lang=zh-CN)
 
 打开主页即可开始制作；想先看效果的话，可以打开示例链接。
